@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Coches</title>
+</head>
+<body>
+    <script>
+        // Pedimos al usuario que introduzca el modelo del coche.
+        const coche = prompt("Introduce el artículo o modelo del coche (ej: Ford Fiesta):");
+
+        // Inicializamos las variables que usaremos.
+        let descuento = 0;
+        let mensaje;
+
+        // Para evitar problemas con mayúsculas/minúsculas o espacios,
+        // convertimos la entrada a minúsculas y quitamos espacios al inicio y final.
+        const cocheNormalizado = coche.toLowerCase().trim();
+
+        // Comprobamos el modelo introducido.
+        if (cocheNormalizado === "ford fiesta") {
+            descuento = 5;
+            mensaje = `El coche "${coche}" tiene un descuento del ${descuento}%.`;
+        } else if (cocheNormalizado === "ford focus") {
+            descuento = 10;
+            mensaje = `El coche "${coche}" tiene un descuento del ${descuento}%.`;
+        } else {
+            mensaje = `Lo sentimos, el artículo "${coche}" no tiene ningún descuento aplicable.`;
+        }
+
+        // Mostramos el resultado en una alerta.
+        alert(mensaje);
+    </script>
+</body>
+</html>

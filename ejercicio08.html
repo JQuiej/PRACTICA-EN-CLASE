@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación de Edad</title>
+</head>
+<body>
+    <script>
+        // 1. Pedir la edad al usuario
+        const edadInput = prompt("Por favor, introduce tu edad:");
+
+        // 2. Convertir la entrada a un número entero
+        const edad = parseInt(edadInput);
+
+        // 3. Validar la edad
+        // Comprueba si la entrada NO es un número (isNaN) O si la edad es menor que 1 O si es mayor que 120.
+        if (isNaN(edad) || edad < 1 || edad > 120) {
+            // Si alguna de estas condiciones es cierta, muestra un mensaje de error.
+            alert("Error: Por favor, introduce una edad válida entre 1 y 120 años.");
+        } else {
+            // Si la edad está en el rango correcto, procede a verificar el permiso.
+            if (edad >= 18) {
+                // Si la edad es 18 o más, concede el acceso.
+                alert("Sí tiene permiso de acceso.");
+            } else {
+                // Si la edad es menor que 18, deniega el acceso.
+                alert("No tiene permiso de acceso por ser menor de edad.");
+            }
+        }
+    </script>
+</body>
+</html>
